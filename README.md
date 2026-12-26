@@ -1,4 +1,4 @@
-# xHE/HLS Plugin for Streaming
+# foobar xHE/HLS Plugin for Streaming
 
 ## Project overview, license and features
 
